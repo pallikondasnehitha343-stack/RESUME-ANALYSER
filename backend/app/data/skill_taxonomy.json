@@ -1,0 +1,650 @@
+[
+  {
+    "canonical_name": "Python",
+    "slug": "python",
+    "esco_uri": "http://data.europa.eu/esco/skill/python",
+    "category": "technical",
+    "subcategory": "programming_languages",
+    "aliases": ["python", "python3", "python 3", "py"],
+    "description": "General-purpose high-level programming language widely used for backend, data science, and NLP."
+  },
+  {
+    "canonical_name": "TypeScript",
+    "slug": "typescript",
+    "esco_uri": "http://data.europa.eu/esco/skill/typescript",
+    "category": "technical",
+    "subcategory": "programming_languages",
+    "aliases": ["typescript", "ts"],
+    "description": "Statically typed superset of JavaScript for scalable web and application development."
+  },
+  {
+    "canonical_name": "JavaScript",
+    "slug": "javascript",
+    "esco_uri": "http://data.europa.eu/esco/skill/javascript",
+    "category": "technical",
+    "subcategory": "programming_languages",
+    "aliases": ["javascript", "js", "ecmascript", "es6"],
+    "description": "Dynamic scripting language for web interfaces and server-side runtimes."
+  },
+  {
+    "canonical_name": "Java",
+    "slug": "java",
+    "esco_uri": "http://data.europa.eu/esco/skill/java",
+    "category": "technical",
+    "subcategory": "programming_languages",
+    "aliases": ["java", "java 8", "java 11", "java 17", "jdk"],
+    "description": "Object-oriented programming language for enterprise and Android applications."
+  },
+  {
+    "canonical_name": "C++",
+    "slug": "cpp",
+    "esco_uri": "http://data.europa.eu/esco/skill/c-plus-plus",
+    "category": "technical",
+    "subcategory": "programming_languages",
+    "aliases": ["c++", "cpp"],
+    "description": "Systems programming language with high performance and memory control."
+  },
+  {
+    "canonical_name": "C#",
+    "slug": "csharp",
+    "esco_uri": "http://data.europa.eu/esco/skill/c-sharp",
+    "category": "technical",
+    "subcategory": "programming_languages",
+    "aliases": ["c#", "csharp", ".net c#"],
+    "description": "Modern object-oriented language for the .NET ecosystem."
+  },
+  {
+    "canonical_name": "Go",
+    "slug": "golang",
+    "esco_uri": "http://data.europa.eu/esco/skill/go",
+    "category": "technical",
+    "subcategory": "programming_languages",
+    "aliases": ["golang", "go language"],
+    "description": "Compiled concurrent language used for cloud infrastructure and microservices."
+  },
+  {
+    "canonical_name": "Rust",
+    "slug": "rust",
+    "esco_uri": "http://data.europa.eu/esco/skill/rust",
+    "category": "technical",
+    "subcategory": "programming_languages",
+    "aliases": ["rust", "rustlang"],
+    "description": "Memory-safe systems programming language."
+  },
+  {
+    "canonical_name": "SQL",
+    "slug": "sql",
+    "esco_uri": "http://data.europa.eu/esco/skill/sql",
+    "category": "technical",
+    "subcategory": "databases",
+    "aliases": ["sql", "structured query language", "tsql", "pl/sql"],
+    "description": "Declarative language for querying and managing relational databases."
+  },
+  {
+    "canonical_name": "HTML5",
+    "slug": "html5",
+    "esco_uri": "http://data.europa.eu/esco/skill/html",
+    "category": "technical",
+    "subcategory": "web_frontend",
+    "aliases": ["html", "html5", "semantic html"],
+    "description": "Markup language for structuring web pages and accessible documents."
+  },
+  {
+    "canonical_name": "CSS3",
+    "slug": "css3",
+    "esco_uri": "http://data.europa.eu/esco/skill/css",
+    "category": "technical",
+    "subcategory": "web_frontend",
+    "aliases": ["css", "css3", "scss", "sass", "flexbox", "css grid"],
+    "description": "Stylesheet language for responsive web layout and visual presentation."
+  },
+  {
+    "canonical_name": "React",
+    "slug": "react",
+    "esco_uri": "http://data.europa.eu/esco/skill/react",
+    "category": "technical",
+    "subcategory": "web_frontend",
+    "aliases": ["react", "reactjs", "react.js", "react hooks"],
+    "description": "Component-based UI library for building interactive web interfaces."
+  },
+  {
+    "canonical_name": "Next.js",
+    "slug": "nextjs",
+    "esco_uri": "http://data.europa.eu/esco/skill/nextjs",
+    "category": "technical",
+    "subcategory": "web_frontend",
+    "aliases": ["next.js", "nextjs", "next js", "app router"],
+    "description": "Full-stack React framework supporting server rendering and static generation."
+  },
+  {
+    "canonical_name": "Angular",
+    "slug": "angular",
+    "esco_uri": "http://data.europa.eu/esco/skill/angular",
+    "category": "technical",
+    "subcategory": "web_frontend",
+    "aliases": ["angular", "angularjs"],
+    "description": "TypeScript-based web application framework."
+  },
+  {
+    "canonical_name": "Vue.js",
+    "slug": "vuejs",
+    "esco_uri": "http://data.europa.eu/esco/skill/vuejs",
+    "category": "technical",
+    "subcategory": "web_frontend",
+    "aliases": ["vue", "vue.js", "vuejs", "nuxt"],
+    "description": "Progressive JavaScript framework for building user interfaces."
+  },
+  {
+    "canonical_name": "Tailwind CSS",
+    "slug": "tailwind-css",
+    "esco_uri": "http://data.europa.eu/esco/skill/tailwind-css",
+    "category": "tool",
+    "subcategory": "web_frontend",
+    "aliases": ["tailwind", "tailwind css", "tailwindcss"],
+    "description": "Utility-first CSS framework for rapid UI development."
+  },
+  {
+    "canonical_name": "Node.js",
+    "slug": "nodejs",
+    "esco_uri": "http://data.europa.eu/esco/skill/nodejs",
+    "category": "technical",
+    "subcategory": "web_backend",
+    "aliases": ["node.js", "nodejs", "node js"],
+    "description": "JavaScript runtime environment for server-side applications."
+  },
+  {
+    "canonical_name": "Express.js",
+    "slug": "expressjs",
+    "esco_uri": "http://data.europa.eu/esco/skill/expressjs",
+    "category": "technical",
+    "subcategory": "web_backend",
+    "aliases": ["express", "express.js", "expressjs"],
+    "description": "Minimalist web framework for Node.js APIs."
+  },
+  {
+    "canonical_name": "FastAPI",
+    "slug": "fastapi",
+    "esco_uri": "http://data.europa.eu/esco/skill/fastapi",
+    "category": "technical",
+    "subcategory": "web_backend",
+    "aliases": ["fastapi", "fast api"],
+    "description": "High-performance asynchronous Python web framework with automatic OpenAPI schemas."
+  },
+  {
+    "canonical_name": "Django",
+    "slug": "django",
+    "esco_uri": "http://data.europa.eu/esco/skill/django",
+    "category": "technical",
+    "subcategory": "web_backend",
+    "aliases": ["django", "django rest framework", "drf"],
+    "description": "Full-featured Python web framework."
+  },
+  {
+    "canonical_name": "Flask",
+    "slug": "flask",
+    "esco_uri": "http://data.europa.eu/esco/skill/flask",
+    "category": "technical",
+    "subcategory": "web_backend",
+    "aliases": ["flask"],
+    "description": "Lightweight Python WSGI web framework."
+  },
+  {
+    "canonical_name": "Spring Boot",
+    "slug": "spring-boot",
+    "esco_uri": "http://data.europa.eu/esco/skill/spring-boot",
+    "category": "technical",
+    "subcategory": "web_backend",
+    "aliases": ["spring boot", "spring", "spring mvc"],
+    "description": "Java framework for production-ready microservices and APIs."
+  },
+  {
+    "canonical_name": "REST APIs",
+    "slug": "rest-apis",
+    "esco_uri": "http://data.europa.eu/esco/skill/rest-api",
+    "category": "technical",
+    "subcategory": "architecture",
+    "aliases": ["rest", "rest api", "rest apis", "restful", "restful api", "openapi", "swagger"],
+    "description": "Designing and consuming HTTP-based representational state transfer APIs."
+  },
+  {
+    "canonical_name": "GraphQL",
+    "slug": "graphql",
+    "esco_uri": "http://data.europa.eu/esco/skill/graphql",
+    "category": "technical",
+    "subcategory": "architecture",
+    "aliases": ["graphql", "apollo graphql"],
+    "description": "Typed query language and runtime for APIs."
+  },
+  {
+    "canonical_name": "Microservices",
+    "slug": "microservices",
+    "esco_uri": "http://data.europa.eu/esco/skill/microservices",
+    "category": "domain",
+    "subcategory": "architecture",
+    "aliases": ["microservices", "microservice architecture", "distributed systems"],
+    "description": "Architectural style structuring applications as loosely coupled services."
+  },
+  {
+    "canonical_name": "PostgreSQL",
+    "slug": "postgresql",
+    "esco_uri": "http://data.europa.eu/esco/skill/postgresql",
+    "category": "technical",
+    "subcategory": "databases",
+    "aliases": ["postgresql", "postgres", "psql", "supabase postgres"],
+    "description": "Open-source object-relational database system."
+  },
+  {
+    "canonical_name": "Supabase",
+    "slug": "supabase",
+    "esco_uri": "http://data.europa.eu/esco/skill/supabase",
+    "category": "tool",
+    "subcategory": "databases",
+    "aliases": ["supabase", "row level security", "rls"],
+    "description": "Backend-as-a-Service built on PostgreSQL with Auth, Storage, and RLS."
+  },
+  {
+    "canonical_name": "MySQL",
+    "slug": "mysql",
+    "esco_uri": "http://data.europa.eu/esco/skill/mysql",
+    "category": "technical",
+    "subcategory": "databases",
+    "aliases": ["mysql", "mariadb"],
+    "description": "Relational database management system."
+  },
+  {
+    "canonical_name": "MongoDB",
+    "slug": "mongodb",
+    "esco_uri": "http://data.europa.eu/esco/skill/mongodb",
+    "category": "technical",
+    "subcategory": "databases",
+    "aliases": ["mongodb", "mongo", "nosql"],
+    "description": "Document-oriented NoSQL database."
+  },
+  {
+    "canonical_name": "Redis",
+    "slug": "redis",
+    "esco_uri": "http://data.europa.eu/esco/skill/redis",
+    "category": "technical",
+    "subcategory": "databases",
+    "aliases": ["redis", "in-memory cache"],
+    "description": "In-memory data structure store used for caching and messaging."
+  },
+  {
+    "canonical_name": "Docker",
+    "slug": "docker",
+    "esco_uri": "http://data.europa.eu/esco/skill/docker",
+    "category": "tool",
+    "subcategory": "devops",
+    "aliases": ["docker", "dockerfile", "docker compose", "containers", "containerization"],
+    "description": "Platform for packaging and running applications in isolated containers."
+  },
+  {
+    "canonical_name": "Kubernetes",
+    "slug": "kubernetes",
+    "esco_uri": "http://data.europa.eu/esco/skill/kubernetes",
+    "category": "tool",
+    "subcategory": "devops",
+    "aliases": ["kubernetes", "k8s", "helm"],
+    "description": "Container orchestration system for automating deployment and scaling."
+  },
+  {
+    "canonical_name": "Amazon Web Services (AWS)",
+    "slug": "aws",
+    "esco_uri": "http://data.europa.eu/esco/skill/aws",
+    "category": "tool",
+    "subcategory": "cloud",
+    "aliases": ["aws", "amazon web services", "ec2", "s3", "aws lambda", "rds"],
+    "description": "Cloud computing services offered by Amazon."
+  },
+  {
+    "canonical_name": "Google Cloud Platform (GCP)",
+    "slug": "gcp",
+    "esco_uri": "http://data.europa.eu/esco/skill/gcp",
+    "category": "tool",
+    "subcategory": "cloud",
+    "aliases": ["gcp", "google cloud", "google cloud platform", "bigquery", "cloud run"],
+    "description": "Cloud computing suite offered by Google."
+  },
+  {
+    "canonical_name": "Microsoft Azure",
+    "slug": "azure",
+    "esco_uri": "http://data.europa.eu/esco/skill/azure",
+    "category": "tool",
+    "subcategory": "cloud",
+    "aliases": ["azure", "microsoft azure"],
+    "description": "Cloud computing platform by Microsoft."
+  },
+  {
+    "canonical_name": "CI/CD",
+    "slug": "cicd",
+    "esco_uri": "http://data.europa.eu/esco/skill/cicd",
+    "category": "domain",
+    "subcategory": "devops",
+    "aliases": ["ci/cd", "ci cd", "continuous integration", "continuous deployment", "github actions", "jenkins", "gitlab ci"],
+    "description": "Automated build, test, and deployment pipelines."
+  },
+  {
+    "canonical_name": "Git",
+    "slug": "git",
+    "esco_uri": "http://data.europa.eu/esco/skill/git",
+    "category": "tool",
+    "subcategory": "version_control",
+    "aliases": ["git", "github", "gitlab", "bitbucket", "version control"],
+    "description": "Distributed version control system for tracking source code changes."
+  },
+  {
+    "canonical_name": "Linux",
+    "slug": "linux",
+    "esco_uri": "http://data.europa.eu/esco/skill/linux",
+    "category": "technical",
+    "subcategory": "systems",
+    "aliases": ["linux", "ubuntu", "bash", "shell scripting", "unix"],
+    "description": "Operating system administration and command-line tooling."
+  },
+  {
+    "canonical_name": "Terraform",
+    "slug": "terraform",
+    "esco_uri": "http://data.europa.eu/esco/skill/terraform",
+    "category": "tool",
+    "subcategory": "devops",
+    "aliases": ["terraform", "infrastructure as code", "iac"],
+    "description": "Infrastructure-as-code tool for provisioning cloud resources."
+  },
+  {
+    "canonical_name": "Machine Learning",
+    "slug": "machine-learning",
+    "esco_uri": "http://data.europa.eu/esco/skill/machine-learning",
+    "category": "domain",
+    "subcategory": "ai_ml",
+    "aliases": ["machine learning", "ml", "supervised learning", "unsupervised learning", "predictive modeling"],
+    "description": "Statistical and algorithmic modeling from empirical data."
+  },
+  {
+    "canonical_name": "Deep Learning",
+    "slug": "deep-learning",
+    "esco_uri": "http://data.europa.eu/esco/skill/deep-learning",
+    "category": "domain",
+    "subcategory": "ai_ml",
+    "aliases": ["deep learning", "neural networks", "cnn", "rnn", "transformers"],
+    "description": "Multi-layer neural network architectures for representation learning."
+  },
+  {
+    "canonical_name": "Natural Language Processing (NLP)",
+    "slug": "nlp",
+    "esco_uri": "http://data.europa.eu/esco/skill/nlp",
+    "category": "domain",
+    "subcategory": "ai_ml",
+    "aliases": ["nlp", "natural language processing", "text mining", "named entity recognition", "ner", "text classification"],
+    "description": "Computational techniques for analyzing, extracting, and generating human language."
+  },
+  {
+    "canonical_name": "Large Language Models (LLMs)",
+    "slug": "llm",
+    "esco_uri": "http://data.europa.eu/esco/skill/llm",
+    "category": "domain",
+    "subcategory": "ai_ml",
+    "aliases": ["llm", "llms", "large language models", "generative ai", "rag", "retrieval augmented generation", "prompt engineering"],
+    "description": "Transformer-based foundation models and retrieval-augmented pipelines."
+  },
+  {
+    "canonical_name": "PyTorch",
+    "slug": "pytorch",
+    "esco_uri": "http://data.europa.eu/esco/skill/pytorch",
+    "category": "tool",
+    "subcategory": "ai_ml",
+    "aliases": ["pytorch", "torch"],
+    "description": "Deep learning framework with dynamic computation graphs."
+  },
+  {
+    "canonical_name": "TensorFlow",
+    "slug": "tensorflow",
+    "esco_uri": "http://data.europa.eu/esco/skill/tensorflow",
+    "category": "tool",
+    "subcategory": "ai_ml",
+    "aliases": ["tensorflow", "keras"],
+    "description": "End-to-end machine learning and neural network platform."
+  },
+  {
+    "canonical_name": "scikit-learn",
+    "slug": "scikit-learn",
+    "esco_uri": "http://data.europa.eu/esco/skill/scikit-learn",
+    "category": "tool",
+    "subcategory": "ai_ml",
+    "aliases": ["scikit-learn", "sklearn", "tf-idf", "tfidf"],
+    "description": "Python library for classical ML algorithms, feature extraction, and evaluation."
+  },
+  {
+    "canonical_name": "spaCy",
+    "slug": "spacy",
+    "esco_uri": "http://data.europa.eu/esco/skill/spacy",
+    "category": "tool",
+    "subcategory": "ai_ml",
+    "aliases": ["spacy", "spacy nlp"],
+    "description": "Industrial-strength Python NLP library for tokenization, POS tagging, and NER."
+  },
+  {
+    "canonical_name": "Hugging Face Transformers",
+    "slug": "huggingface",
+    "esco_uri": "http://data.europa.eu/esco/skill/huggingface",
+    "category": "tool",
+    "subcategory": "ai_ml",
+    "aliases": ["hugging face", "huggingface", "sentence transformers", "sentence-transformers", "bert", "embeddings"],
+    "description": "Pretrained transformer models and sentence embeddings."
+  },
+  {
+    "canonical_name": "Pandas",
+    "slug": "pandas",
+    "esco_uri": "http://data.europa.eu/esco/skill/pandas",
+    "category": "tool",
+    "subcategory": "data_science",
+    "aliases": ["pandas", "dataframe"],
+    "description": "Python data manipulation and tabular analysis library."
+  },
+  {
+    "canonical_name": "NumPy",
+    "slug": "numpy",
+    "esco_uri": "http://data.europa.eu/esco/skill/numpy",
+    "category": "tool",
+    "subcategory": "data_science",
+    "aliases": ["numpy", "numerical computing"],
+    "description": "Fundamental package for scientific and array computing in Python."
+  },
+  {
+    "canonical_name": "Data Analysis & Visualization",
+    "slug": "data-analysis",
+    "esco_uri": "http://data.europa.eu/esco/skill/data-analysis",
+    "category": "domain",
+    "subcategory": "data_science",
+    "aliases": ["data analysis", "data visualization", "matplotlib", "seaborn", "tableau", "power bi", "exploratory data analysis"],
+    "description": "Interpreting datasets and presenting statistical insights visually."
+  },
+  {
+    "canonical_name": "Computer Vision",
+    "slug": "computer-vision",
+    "esco_uri": "http://data.europa.eu/esco/skill/computer-vision",
+    "category": "domain",
+    "subcategory": "ai_ml",
+    "aliases": ["computer vision", "opencv", "ocr", "image processing", "object detection"],
+    "description": "Extracting structured visual understanding from images and documents."
+  },
+  {
+    "canonical_name": "Automated Testing & QA",
+    "slug": "automated-testing",
+    "esco_uri": "http://data.europa.eu/esco/skill/software-testing",
+    "category": "domain",
+    "subcategory": "quality",
+    "aliases": ["pytest", "jest", "playwright", "cypress", "unit testing", "integration testing", "tdd", "qa", "software testing"],
+    "description": "Writing automated unit, integration, and end-to-end verification suites."
+  },
+  {
+    "canonical_name": "Cybersecurity & Application Security",
+    "slug": "security",
+    "esco_uri": "http://data.europa.eu/esco/skill/cybersecurity",
+    "category": "domain",
+    "subcategory": "security",
+    "aliases": ["cybersecurity", "application security", "owasp", "jwt", "oauth", "oauth2", "authentication", "authorization", "encryption"],
+    "description": "Securing web applications, APIs, authentication, and data privacy."
+  },
+  {
+    "canonical_name": "Data Structures & Algorithms",
+    "slug": "dsa",
+    "esco_uri": "http://data.europa.eu/esco/skill/algorithms",
+    "category": "domain",
+    "subcategory": "computer_science",
+    "aliases": ["data structures", "algorithms", "dsa", "complexity analysis"],
+    "description": "Core algorithmic problem solving and efficient data organization."
+  },
+  {
+    "canonical_name": "Object-Oriented Programming",
+    "slug": "oop",
+    "esco_uri": "http://data.europa.eu/esco/skill/oop",
+    "category": "domain",
+    "subcategory": "computer_science",
+    "aliases": ["object-oriented programming", "oop", "solid principles", "design patterns"],
+    "description": "Modular software design with encapsulation, polymorphism, and abstractions."
+  },
+  {
+    "canonical_name": "System Design",
+    "slug": "system-design",
+    "esco_uri": "http://data.europa.eu/esco/skill/system-design",
+    "category": "domain",
+    "subcategory": "architecture",
+    "aliases": ["system design", "software architecture", "scalability", "caching", "load balancing"],
+    "description": "Designing reliable, scalable, and maintainable software architectures."
+  },
+  {
+    "canonical_name": "Web Accessibility (WCAG)",
+    "slug": "accessibility",
+    "esco_uri": "http://data.europa.eu/esco/skill/accessibility",
+    "category": "domain",
+    "subcategory": "web_frontend",
+    "aliases": ["accessibility", "a11y", "wcag", "aria"],
+    "description": "Designing inclusive interfaces usable with keyboards and assistive technologies."
+  },
+  {
+    "canonical_name": "Agile & Scrum",
+    "slug": "agile",
+    "esco_uri": "http://data.europa.eu/esco/skill/agile",
+    "category": "domain",
+    "subcategory": "methodology",
+    "aliases": ["agile", "scrum", "kanban", "sprint planning", "jira"],
+    "description": "Iterative software delivery and cross-functional sprint collaboration."
+  },
+  {
+    "canonical_name": "Communication",
+    "slug": "communication",
+    "esco_uri": "http://data.europa.eu/esco/skill/communication",
+    "category": "soft",
+    "subcategory": "interpersonal",
+    "aliases": ["communication", "written communication", "verbal communication", "technical writing", "documentation", "presentations"],
+    "description": "Conveying technical and business ideas clearly across stakeholders."
+  },
+  {
+    "canonical_name": "Problem Solving",
+    "slug": "problem-solving",
+    "esco_uri": "http://data.europa.eu/esco/skill/problem-solving",
+    "category": "soft",
+    "subcategory": "cognitive",
+    "aliases": ["problem solving", "problem-solving", "critical thinking", "analytical thinking", "debugging", "troubleshooting"],
+    "description": "Investigating root causes and formulating structured solutions."
+  },
+  {
+    "canonical_name": "Teamwork & Collaboration",
+    "slug": "teamwork",
+    "esco_uri": "http://data.europa.eu/esco/skill/teamwork",
+    "category": "soft",
+    "subcategory": "interpersonal",
+    "aliases": ["teamwork", "collaboration", "cross-functional collaboration", "team player", "pair programming", "code review"],
+    "description": "Working constructively with peers across engineering and product teams."
+  },
+  {
+    "canonical_name": "Leadership & Ownership",
+    "slug": "leadership",
+    "esco_uri": "http://data.europa.eu/esco/skill/leadership",
+    "category": "soft",
+    "subcategory": "management",
+    "aliases": ["leadership", "mentoring", "mentorship", "ownership", "project management", "team lead"],
+    "description": "Guiding initiatives, mentoring teammates, and driving delivery accountability."
+  },
+  {
+    "canonical_name": "Adaptability & Continuous Learning",
+    "slug": "adaptability",
+    "esco_uri": "http://data.europa.eu/esco/skill/adaptability",
+    "category": "soft",
+    "subcategory": "cognitive",
+    "aliases": ["adaptability", "fast learner", "continuous learning", "self-motivated", "resilience"],
+    "description": "Quickly learning new tools and adapting to changing project requirements."
+  },
+  {
+    "canonical_name": "Time Management",
+    "slug": "time-management",
+    "esco_uri": "http://data.europa.eu/esco/skill/time-management",
+    "category": "soft",
+    "subcategory": "organization",
+    "aliases": ["time management", "prioritization", "deadline-driven", "multitasking"],
+    "description": "Planning workloads and delivering milestones reliably on schedule."
+  },
+  {
+    "canonical_name": "Flutter & Dart",
+    "slug": "flutter",
+    "esco_uri": "http://data.europa.eu/esco/skill/flutter",
+    "category": "technical",
+    "subcategory": "mobile",
+    "aliases": ["flutter", "dart"],
+    "description": "Cross-platform mobile and desktop UI toolkit."
+  },
+  {
+    "canonical_name": "React Native",
+    "slug": "react-native",
+    "esco_uri": "http://data.europa.eu/esco/skill/react-native",
+    "category": "technical",
+    "subcategory": "mobile",
+    "aliases": ["react native"],
+    "description": "Cross-platform mobile framework using React."
+  },
+  {
+    "canonical_name": "Android Development",
+    "slug": "android",
+    "esco_uri": "http://data.europa.eu/esco/skill/android",
+    "category": "technical",
+    "subcategory": "mobile",
+    "aliases": ["android", "kotlin", "jetpack compose"],
+    "description": "Native mobile application development for Android."
+  },
+  {
+    "canonical_name": "Apache Spark",
+    "slug": "spark",
+    "esco_uri": "http://data.europa.eu/esco/skill/apache-spark",
+    "category": "tool",
+    "subcategory": "data_engineering",
+    "aliases": ["apache spark", "pyspark", "spark"],
+    "description": "Distributed big data processing engine."
+  },
+  {
+    "canonical_name": "ETL & Data Pipelines",
+    "slug": "etl",
+    "esco_uri": "http://data.europa.eu/esco/skill/etl",
+    "category": "domain",
+    "subcategory": "data_engineering",
+    "aliases": ["etl", "elt", "data pipelines", "airflow", "apache airflow", "kafka"],
+    "description": "Extracting, transforming, and streaming data reliably across systems."
+  },
+  {
+    "canonical_name": "Figma & UI/UX Design",
+    "slug": "ui-ux",
+    "esco_uri": "http://data.europa.eu/esco/skill/ui-ux",
+    "category": "tool",
+    "subcategory": "design",
+    "aliases": ["figma", "ui/ux", "ux design", "ui design", "wireframing", "prototyping"],
+    "description": "Designing user flows, wireframes, and interactive interface systems."
+  },
+  {
+    "canonical_name": "AWS Certified",
+    "slug": "aws-certified",
+    "esco_uri": "http://data.europa.eu/esco/skill/aws-certified",
+    "category": "certification",
+    "subcategory": "cloud",
+    "aliases": ["aws certified", "solutions architect", "aws developer associate", "cloud practitioner"],
+    "description": "Industry cloud certification from Amazon Web Services."
+  }
+]

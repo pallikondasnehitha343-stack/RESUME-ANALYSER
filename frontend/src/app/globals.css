@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #eef5ff;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+  --border-subtle: #dbeafe;
+  --border-strong: #93c5fd;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: linear-gradient(180deg, #eef5ff 0%, #f3f4ff 55%, #f8fafc 100%);
+  color: var(--text-primary);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Primary modern blue-purple gradient action button */
+.btn-gradient {
+  background-image: linear-gradient(135deg, #2563eb 0%, #4f46e5 52%, #7c3aed 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 14px -2px rgba(79, 70, 229, 0.32);
+  transition: filter 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-gradient:hover:not(:disabled) {
+  filter: brightness(1.06);
+  box-shadow: 0 6px 18px -2px rgba(79, 70, 229, 0.42);
+}
+
+.btn-gradient:active:not(:disabled) {
+  transform: translateY(0.5px);
+}
+
+/* Accessible skip link & visually hidden helper */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus-visible {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 60;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+}
+
+/* Clear focus indicators for keyboard navigation */
+:where(a:any-link, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 3px solid #4338ca;
+  outline-offset: 2px;
+}
+
+/* Non-intrusive invalid state styling after interaction */
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid {
+  border-color: #dc2626;
+}
+
+input,
+textarea,
+select {
+  font-size: max(1rem, 1em);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
