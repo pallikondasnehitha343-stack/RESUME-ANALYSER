@@ -35,7 +35,10 @@ Supabase PostgreSQL (Migrations, Constraints, Indexes, Row Level Security)
    - Distinguishes **required**, **preferred**, and **soft** skills using section headers and contextual cues (`preferred`, `nice to have`, `bonus`, `plus`), along with minimum years of experience and education requirements.
 5. **Hybrid Explainable Matching & Scoring** (`backend/app/services/matcher.py`):
    - Transparent formula:
-     $$\text{Overall Score} = 0.40(\text{Required}) + 0.25(\text{Semantic}) + 0.15(\text{TF-IDF}) + 0.10(\text{Preferred \& Soft}) + 0.10(\text{Experience \& Edu})$$
+
+     $$
+     \text{Overall Score} = 0.40(\text{Required Skills}) + 0.25(\text{Semantic Similarity}) + 0.15(\text{TF-IDF Keyword Overlap}) + 0.10(\text{Preferred and Soft Skills}) + 0.10(\text{Experience and Education})
+     $$
    - Uses **Sentence Transformers (`all-MiniLM-L6-v2`)** for semantic similarity (with automatic TF-IDF cosine fallback if embeddings are disabled/offline) and **scikit-learn `TfidfVectorizer`** for lexical overlap.
    - Flags **Matched**, **Partial** (adjacent/related taxonomy or semantic matches), and **Missing** skills with explanations and actionable resume improvement suggestions.
 6. **Downloadable Reports** (`backend/app/services/report_generator.py`):
